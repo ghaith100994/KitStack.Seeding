@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+- Multi-targets `net10.0` and `net11.0`. First-party Microsoft packages follow the target framework: 10.0.16 on
+  `net10.0` and 11.0.1 on `net11.0`.
+- The sample app now runs on `net11.0` only.
+- Test dependencies updated (`Microsoft.NET.Test.Sdk` 18.13.0, `xunit.runner.visualstudio` 4.0.2, `coverlet.collector` 10.1.1).
+
 ## 0.1.0
 
 First release.
