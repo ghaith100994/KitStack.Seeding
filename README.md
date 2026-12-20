@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/ghaith100994/KitStack.Seeding/actions/workflows/ci.yml/badge.svg)](https://github.com/ghaith100994/KitStack.Seeding/actions/workflows/ci.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](./LICENSE)
-[![.NET 10](https://img.shields.io/badge/.NET-10.0-blue.svg)](https://dotnet.microsoft.com/)
+[![.NET 10 | 11](https://img.shields.io/badge/.NET-10.0%20%7C%2011.0-blue.svg)](https://dotnet.microsoft.com/)
 
 KitStack.Seeding seeds reference data, lookup data and demo data from versioned JSON files into EF Core, in a fixed
 order, once per start, safely.
@@ -232,6 +232,9 @@ services.AddSeeding<AppDbContext>(o => o.Files.Use(files)).AddSeeder<CountriesSe
 This repository's own tests ([tests/KitStack.Seeding.Tests](tests/KitStack.Seeding.Tests)) show the pattern.
 
 ## Building
+
+Every package targets `net10.0` and `net11.0`. Building needs the .NET 11 SDK, and running the tests on both
+frameworks also needs the .NET 10 runtime.
 
 ```bash
 dotnet build
